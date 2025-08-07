@@ -1,0 +1,22 @@
+CREATE TABLE fda_decisions (
+    id SERIAL PRIMARY KEY,
+    decision_date DATE NOT NULL,
+    drug_name VARCHAR(255) NOT NULL,
+    decision_type outcome NOT NULL,
+    sponsor_ticker VARCHAR(255) NOT NULL,
+    market_share FLOAT NOT NULL,
+    adcom_pos INTEGER,
+    adcom_neg INTEGER,
+    admin_party party NOT NULL,
+    breakthrough BOOLEAN,
+    priority_review BOOLEAN,
+    orphan_drug BOOLEAN,
+    accelerated_approval BOOLEAN,
+    fast_track BOOLEAN,
+    supplemental BOOLEAN,
+    ema_approval BOOLEAN,
+    market_cap NUMERIC(14, 0),
+    application_type app_type,
+    first_cycle BOOLEAN,
+    company_name VARCHAR(255)
+);

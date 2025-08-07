@@ -1,0 +1,17 @@
+sponsor ticker: TEXT
+drug name: TEXT
+indication: TEXT
+
+AdvisoryCommittee_pos: int
+AdvisoryCommittee_neg: int
+Breakthrough designation: bool
+Priority Review designation: bool
+supplemental application: bool
+
+Market cap: NUMERIC?
+Administration Party: Enum(Dem, Rep)
+EMA Prior Approval: bool
+
+NDA/BLA: ENUM(NDA, BLA)
+
+outcome: enum(approval/crl/denial)
